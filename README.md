@@ -1,16 +1,14 @@
-## Hi there 👋
+# Nikita Kulikov
 
-<!--
-**Nek1tos01/Nek1tos01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Applied AI undergraduate at Novosibirsk State University. I’m interested in applied ML research, time series and reservoir computing.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[DVS Emulator](https://github.com/Nek1tos01/dvs-emulator)** · Python, NumPy, OpenCV, PyTorch  
+  Turns video into ON/OFF events from changes in pixel brightness and feeds them into a spiking neuron layer. [Demo notebook](https://github.com/Nek1tos01/dvs-emulator/blob/main/notebooks/demo.ipynb).
+- **[MNIST digit classifier in C](https://github.com/Nek1tos01/symbol-classification-c)** · C11  
+  A neural network implemented from scratch, with backpropagation, SGD and visualization of the learning curves and hidden-layer activations. [Network implementation](https://github.com/Nek1tos01/symbol-classification-c/blob/main/src/nn.c).
+- **[PersonalExpenses](https://github.com/Nek1tos01/PersonalExpenses)** · C++11  
+  A console expense tracker that compares three monthly forecasting baselines and chooses the one with the lowest historical MAE.
+- **[Budget](https://github.com/Nek1tos01/Budget)** · React, TypeScript, C++/WebAssembly  
+  A budgeting web app with an iPhone demo, local receipt OCR and offline sync.
