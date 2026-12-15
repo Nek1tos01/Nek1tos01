@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="300" viewBox="0 0 1040 300" role="img" aria-labelledby="title description">
+<title id="title">Nikita Kulikov</title>
+<desc id="description">Applied AI at Novosibirsk State University. Machine learning and software projects.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#131a2b"/><stop offset="1" stop-color="#0d131e"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#73e8ce"/><stop offset="1" stop-color="#4fb0cb"/></linearGradient>
+ <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#69899b" stroke-opacity=".23"/></pattern>
+</defs>
+<rect x=".5" y=".5" width="1039" height="299" rx="22" fill="url(#bg)" stroke="#334359"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+ <rect x="51" y="46" width="5" height="15" rx="2.5" fill="#73e8ce"/>
+ <text x="68" y="60" fill="#94c6c2" font-size="16" letter-spacing="3.1">APPLIED AI / NSU</text>
+ <text x="47" y="133" font-size="65" font-weight="700" letter-spacing="-2" fill="#f3f7fc">Nikita Kulikov</text>
+ <text x="52" y="174" font-size="22" fill="#bdcadd">Machine learning experiments and software</text>
+ <path d="M52 204H542" stroke="#354658" stroke-width="1"/>
+ <text x="52" y="248" font-size="15" letter-spacing="2.5" fill="#8da5bb">PYTHON</text>
+ <circle cx="158" cy="243" r="3" fill="#73e8ce"/>
+ <text x="175" y="248" font-size="15" letter-spacing="2.5" fill="#8da5bb">C / C++</text>
+ <circle cx="277" cy="243" r="3" fill="#73e8ce"/>
+ <text x="295" y="248" font-size="15" letter-spacing="2.5" fill="#8da5bb">PYTORCH</text>
+</g>
+<rect x="633" y="42" width="355" height="216" rx="14" fill="#0a1420" stroke="#2b485b"/>
+<rect x="652" y="64" width="316" height="160" fill="url(#grid)"/>
+<path d="M652 198H680V190H704V175H729V183H752V152H776V158H803V132H829V142H853V108H880V118H904V93H937" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linejoin="round"/>
+<path d="M652 180H680V174H704V159H729V167H752V135H776V141H803V114H829V124H853V91H880V99H904V76H937" fill="none" stroke="#5aa9d0" stroke-opacity=".38" stroke-width="2" stroke-dasharray="4 7"/>
+<g fill="#73e8ce"><circle cx="704" cy="175" r="4"/><circle cx="776" cy="158" r="4"/><circle cx="853" cy="108" r="4"/><circle cx="937" cy="93" r="4"/></g>
+<text x="653" y="241" fill="#8da5bb" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" letter-spacing="2">PROJECT PORTFOLIO</text>
+</svg>
