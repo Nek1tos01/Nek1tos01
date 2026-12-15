@@ -1,10 +1,10 @@
-![Nikita Kulikov · Applied AI at NSU · Cobalt glass trefoil, a custom portfolio illustration](cover.svg)
+![Nikita Kulikov · Applied AI at NSU · Cobalt glass trefoil, a custom portfolio illustration](portfolio-glass.svg)
 
 # Nikita Kulikov
 
 I study Applied AI at Novosibirsk State University. I’m interested in applied machine learning and in testing what a model or algorithm actually does. I like projects where I can trace the result all the way from the input to the output.
 
-[**Portfolio & résumé ↗**](https://resumenikitakulikov.royydol.workers.dev/) · [**DVS demo**](https://github.com/Nek1tos01/dvs-emulator/blob/main/notebooks/demo.ipynb) · [**MNIST experiment**](https://github.com/Nek1tos01/symbol-classification-c#пример-обучения-на-mnist) · [**Software projects**](#software-projects)
+[**Portfolio & résumé**](https://resumenikitakulikov.royydol.workers.dev/) · [**DVS demo**](https://github.com/Nek1tos01/dvs-emulator/blob/main/notebooks/demo.ipynb) · [**MNIST experiment**](https://github.com/Nek1tos01/symbol-classification-c#пример-обучения-на-mnist) · [**Software projects**](#software-projects)
 
 ## Selected projects
 
